@@ -24,8 +24,10 @@ import com.example.myapplication.R
 import com.example.myapplication.modeldata.DetailSiswa
 import com.example.myapplication.modeldata.UIStateSiswa
 import com.example.myapplication.view.route.DestinasiEdit
+import com.example.myapplication.viewmodel.EditSiswaViewModel
 import com.example.myapplication.viewmodel.EditViewModel
 import com.example.myapplication.viewmodel.PenyediaViewModel
+import com.example.myapplication.viewmodel.provider.PenyediaViewModel as PenyediaViewModelSiswa
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
